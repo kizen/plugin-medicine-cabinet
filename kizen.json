@@ -1,7 +1,7 @@
 [
   {
     "name": "Medicine Cabinet",
-    "version": "1.6.2",
+    "version": "1.6.3",
     "api_name": "drug_search",
     "description": "Search for medications, pharmacies, or providers, and add them to a contact's profile for enrollment quotes",
     "categories": ["healthcare"],
